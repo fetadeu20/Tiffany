@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convite Especial ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+</head>
+
+<body>
+
+    <div class="cinema-lights">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    <!-- Corações -->
+    <div class="hearts">
+        <span>❤️</span>
+        <span>❤️</span>
+        <span>❤️</span>
+        <span>❤️</span>
+        <span>❤️</span>
+    </div>
+
+
+
+    <!-- Luzes -->
+    <div class="lights"></div>
+
+    <!-- Container Principal -->
+    <main class="container">
+
+        <!-- TELA 1 -->
+        <section id="welcomeScreen" class="screen active">
+
+
+            <div class="ticket-invite">
+
+                <div class="ticket-top">
+                    🎬 CONVITE ESPECIAL 🎬
+                </div>
+
+                <div class="ticket-body">
+
+                    <h1 class="invite-name">
+                        TIFFANY DE JESUS OLIVEIRA ❤️
+                    </h1>
+
+                    <p>
+                        Você está sendo convidada para uma sessão de filme muito especial.
+                    </p>
+
+                    <div class="invite-details">
+
+                        <div>🥘 Comida inclusa</div>
+                        <div>🎥 Filme escolhido por você</div>
+                        <div>❤️ Companhia especial vulgo seu namorado lindo</div>
+
+                    </div>
+
+                    <button id="acceptBtn" class="main-btn">
+                        Aceitar Convite
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TELA 2 -->
+        <section id="restaurantScreen" class="screen">
+
+            <div class="card">
+
+                <h2>🍽️ Aonde vamos comer?</h2>
+
+                <div class="options-container">
+
+                    <button class="restaurant-btn">
+                        Uillas
+                    </button>
+
+                    <button class="restaurant-btn">
+                        Wakame
+                    </button>
+
+                    <button class="restaurant-btn">
+                        Tomo Tomo
+                    </button>
+
+                    <button class="restaurant-btn">
+                        Dede Lanches
+                    </button>
+
+                    <button id="runawayBtn" class="restaurant-btn">
+    Você quem sabe 
+</button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- TELA 3 -->
+        <section id="movieScreen" class="screen">
+
+            <div class="card">
+
+                <h2>🎥 Qual filme vamos assistir?</h2>
+
+                <p class="subtitle">
+                    Escreva o filme que você gostaria de assistir.
+                </p>
+
+                <input type="text" id="movieInput" placeholder="Digite o nome do filme...">
+
+                <button id="finishBtn" class="main-btn">
+                    Finalizar ❤️
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- TELA 4 -->
+        <section id="ticketScreen" class="screen">
+
+            <div id="finalTicket" class="movie-ticket">
+
+                <div class="ticket-main">
+
+                    <div class="ticket-header">
+
+                        <h1>🎬 MOVIE DATE</h1>
+
+                        <p>
+                            Convite Oficial
+                        </p>
+
+                    </div>
+
+                    <div class="ticket-content">
+
+                        <div class="ticket-item">
+                            <span>Convidada:</span>
+                            <strong>Tiffany de Jesus Oliveira ❤️</strong>
+                        </div>
+
+                        <div class="ticket-item">
+                            <span>Data:</span>
+                            <strong>12/06</strong>
+                        </div>
+
+                        <div class="ticket-item">
+                            <span>Restaurante:</span>
+                            <strong id="ticketRestaurant">
+                                ---
+                            </strong>
+                        </div>
+
+                        <div class="ticket-item">
+                            <span>Filme:</span>
+                            <strong id="ticketMovie">
+                                ---
+                            </strong>
+                        </div>
+
+                    </div>
+
+                    <div class="ticket-footer">
+
+                        🍿 Uma noite especial nos espera ❤️
+
+                    </div>
+
+                </div>
+
+                <div class="ticket-side">
+
+                    <span>Cinema lovers</span>
+
+                    <div class="barcode"></div>
+                </div>
+
+            </div>
+
+            </div>
+
+            <div class="ticket-buttons">
+
+                <button id="downloadTicketBtn" class="main-btn">
+                    📸 Baixar Ticket
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+    <button id="downloadTicketBtn">
+    📸 Baixar Ticket
+</button>
+
+</body>
+
+</html>
